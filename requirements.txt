@@ -1,0 +1,13 @@
+pymupdf
+langchain-text-splitters
+langchain-openai
+sentence-transformers
+faiss-cpu
+rank_bm25
+numpy
+pandas
+matplotlib
+notebook
+streamlit
+python-dotenv
+pytest

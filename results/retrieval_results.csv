@@ -1,0 +1,109 @@
+﻿id,car,question,retriever,gold_pages,retrieved_pages,first_hit_rank,hit_at_1,hit_at_3,hit_at_5,mrr
+cultus_01,cultus,How do I jump-start the vehicle?,bm25,258,258;258;258;257;257,1,1,1,1,1.0
+cultus_01,cultus,How do I jump-start the vehicle?,dense,258,258;258;258;257;118,1,1,1,1,1.0
+cultus_01,cultus,How do I jump-start the vehicle?,hybrid,258,258;258;258;257;257,1,1,1,1,1.0
+cultus_02,cultus,What does the engine oil pressure warning light mean?,bm25,86,86;86;86;31;135,1,1,1,1,1.0
+cultus_02,cultus,What does the engine oil pressure warning light mean?,dense,86,86;75;75;4;89,1,1,1,1,1.0
+cultus_02,cultus,What does the engine oil pressure warning light mean?,hybrid,86,86;135;86;221;75,1,1,1,1,1.0
+cultus_03,cultus,The red temperature light on the dashboard is staying on while I drive. What is wrong?,bm25,90;260,90;85;85;85;86,1,1,1,1,1.0
+cultus_03,cultus,The red temperature light on the dashboard is staying on while I drive. What is wrong?,dense,90;260,90;260;90;89;85,1,1,1,1,1.0
+cultus_03,cultus,The red temperature light on the dashboard is staying on while I drive. What is wrong?,hybrid,90;260,90;85;85;90;85,1,1,1,1,1.0
+cultus_04,cultus,My car is overheating on the road. What steps should I take?,bm25,260;261,261;126;260;152;225,1,1,1,1,1.0
+cultus_04,cultus,My car is overheating on the road. What steps should I take?,dense,260;261,261;260;103;149;149,1,1,1,1,1.0
+cultus_04,cultus,My car is overheating on the road. What steps should I take?,hybrid,260;261,261;260;217;217;126,1,1,1,1,1.0
+cultus_05,cultus,What is the engine oil capacity?,bm25,279,223;221;221;104;86,0,0,0,0,0.0
+cultus_05,cultus,What is the engine oil capacity?,dense,279,279;104;223;221;279,1,1,1,1,1.0
+cultus_05,cultus,What is the engine oil capacity?,hybrid,279,223;104;221;221;221,0,0,0,0,0.0
+cultus_06,cultus,"How do I remove a fuse, and where is the amperage of each fuse shown?",bm25,236;237,237;237;236;239;235,1,1,1,1,1.0
+cultus_06,cultus,"How do I remove a fuse, and where is the amperage of each fuse shown?",dense,236;237,236;237;237;238;236,1,1,1,1,1.0
+cultus_06,cultus,"How do I remove a fuse, and where is the amperage of each fuse shown?",hybrid,236;237,237;237;236;236;235,1,1,1,1,1.0
+cultus_07,cultus,How many litres of petrol can the tank take?,bm25,279,75;275;264;209;80,0,0,0,0,0.0
+cultus_07,cultus,How many litres of petrol can the tank take?,dense,279,279;275;279;275;275,1,1,1,1,1.0
+cultus_07,cultus,How many litres of petrol can the tank take?,hybrid,279,275;75;279;80;264,3,0,1,1,0.3333333333333333
+cultus_08,cultus,What type of brake fluid should be used?,bm25,228;279,228;231;84;231;234,1,1,1,1,1.0
+cultus_08,cultus,What type of brake fluid should be used?,dense,228;279,228;228;228;279;155,1,1,1,1,1.0
+cultus_08,cultus,What type of brake fluid should be used?,hybrid,228;279,228;228;228;228;85,1,1,1,1,1.0
+cultus_09,cultus,Where can I find the correct tyre pressure for my car?,bm25,150;153;233;278,219;150;218;219;20,2,0,1,1,0.5
+cultus_09,cultus,Where can I find the correct tyre pressure for my car?,dense,150;153;233;278,230;278;230;8;233,2,0,1,1,0.5
+cultus_09,cultus,Where can I find the correct tyre pressure for my car?,hybrid,150;153;233;278,8;230;144;218;219,0,0,0,0,0.0
+cultus_10,cultus,What is the tightening torque for the wheel nuts?,bm25,257,257;256;222;226;223,1,1,1,1,1.0
+cultus_10,cultus,What is the tightening torque for the wheel nuts?,dense,257,257;218;229;256;256,1,1,1,1,1.0
+cultus_10,cultus,What is the tightening torque for the wheel nuts?,hybrid,257,257;256;256;222;232,1,1,1,1,1.0
+cultus_11,cultus,I have a flat tyre. How do I put the spare wheel on?,bm25,256;257,218;219;219;218;218,0,0,0,0,0.0
+cultus_11,cultus,I have a flat tyre. How do I put the spare wheel on?,dense,256;257,252;252;233;251;233,0,0,0,0,0.0
+cultus_11,cultus,I have a flat tyre. How do I put the spare wheel on?,hybrid,256;257,233;233;256;253;278,3,0,1,1,0.3333333333333333
+cultus_12,cultus,How often should the brake fluid be replaced?,bm25,218,228;98;228;84;228,0,0,0,0,0.0
+cultus_12,cultus,How often should the brake fluid be replaced?,dense,218,228;218;228;228;216,2,0,1,1,0.5
+cultus_12,cultus,How often should the brake fluid be replaced?,hybrid,218,228;228;85;228;228,0,0,0,0,0.0
+civic_01,civic,My battery died. How do I start the car?,bm25,729;730,38;235;351;39;730,5,0,0,1,0.2
+civic_01,civic,My battery died. How do I start the car?,dense,729;730,729;725;725;727;726,1,1,1,1,1.0
+civic_01,civic,My battery died. How do I start the car?,hybrid,729;730,725;730;725;725;726,2,0,1,1,0.5
+civic_02,civic,How fast am I allowed to drive on the small spare wheel?,bm25,705,706;27;2;255;308,0,0,0,0,0.0
+civic_02,civic,How fast am I allowed to drive on the small spare wheel?,dense,705,43;760;523;516;465,0,0,0,0,0.0
+civic_02,civic,How fast am I allowed to drive on the small spare wheel?,hybrid,705,705;705;539;706;43,1,1,1,1,1.0
+civic_03,civic,What should I do when the low tire pressure/TPMS indicator comes on?,bm25,740,740;740;39;501;711,1,1,1,1,1.0
+civic_03,civic,What should I do when the low tire pressure/TPMS indicator comes on?,dense,740,502;740;740;502;711,2,0,1,1,0.5
+civic_03,civic,What should I do when the low tire pressure/TPMS indicator comes on?,hybrid,740,740;740;711;502;501,1,1,1,1,1.0
+civic_04,civic,What is the recommended engine oil?,bm25,662;753;755,662;735;668;643;668,1,1,1,1,1.0
+civic_04,civic,What is the recommended engine oil?,dense,662;753;755,662;662;667;650;665,1,1,1,1,1.0
+civic_04,civic,What is the recommended engine oil?,hybrid,662;753;755,662;662;665;668;643,1,1,1,1,1.0
+civic_05,civic,What is the fuel tank capacity?,bm25,32;640;752;754,642;32;754;640;750,2,0,1,1,0.5
+civic_05,civic,What is the fuel tank capacity?,dense,32;640;752;754,753;32;754;640;643,2,0,1,1,0.5
+civic_05,civic,What is the fuel tank capacity?,hybrid,32;640;752;754,32;640;754;754;750,1,1,1,1,1.0
+civic_06,civic,What brake fluid is specified?,bm25,672;753;755,672;737;94;753;671,1,1,1,1,1.0
+civic_06,civic,What brake fluid is specified?,dense,672;753;755,672;755;660;753;655,1,1,1,1,1.0
+civic_06,civic,What brake fluid is specified?,hybrid,672;753;755,672;755;753;94;655,1,1,1,1,1.0
+civic_07,civic,Steam is coming out from under the bonnet. What should I do first?,bm25,733,733;733;39;38;735,1,1,1,1,1.0
+civic_07,civic,Steam is coming out from under the bonnet. What should I do first?,dense,733,733;733;734;670;734,1,1,1,1,1.0
+civic_07,civic,Steam is coming out from under the bonnet. What should I do first?,hybrid,733,733;733;39;734;38,1,1,1,1,1.0
+civic_08,civic,What should I do if the Engine oil pressure low warning appears?,bm25,735,735;735;119;152;668,1,1,1,1,1.0
+civic_08,civic,What should I do if the Engine oil pressure low warning appears?,dense,735,735;735;668;119;664,1,1,1,1,1.0
+civic_08,civic,What should I do if the Engine oil pressure low warning appears?,hybrid,735,735;735;119;668;152,1,1,1,1,1.0
+civic_09,civic,Where are the fuse boxes located?,bm25,741;743,743;741;745;746;610,1,1,1,1,1.0
+civic_09,civic,Where are the fuse boxes located?,dense,741;743,743;741;745;746;744,1,1,1,1,1.0
+civic_09,civic,Where are the fuse boxes located?,hybrid,741;743,743;741;745;746;230,1,1,1,1,1.0
+civic_10,civic,How will the car tell me that it is time for an oil change?,bm25,649;650,649;2;668;662;315,1,1,1,1,1.0
+civic_10,civic,How will the car tell me that it is time for an oil change?,dense,649;650,655;649;653;735;656,2,0,1,1,0.5
+civic_10,civic,How will the car tell me that it is time for an oil change?,hybrid,649;650,649;652;650;663;666,1,1,1,1,1.0
+civic_11,civic,Where is the recommended tyre pressure written?,bm25,681;682;717;740;753,686;683;506;683;39,0,0,0,0,0.0
+civic_11,civic,Where is the recommended tyre pressure written?,dense,681;682;717;740;753,682;683;683;753;506,1,1,1,1,1.0
+civic_11,civic,Where is the recommended tyre pressure written?,hybrid,681;682;717;740;753,683;683;506;501;502,0,0,0,0,0.0
+civic_12,civic,How do I open the hood?,bm25,35;661,661;38;733;733;661,1,1,1,1,1.0
+civic_12,civic,How do I open the hood?,dense,35;661,661;661;35;228;749,1,1,1,1,1.0
+civic_12,civic,How do I open the hood?,hybrid,35;661,661;661;733;35;189,1,1,1,1,1.0
+corolla_01,corolla,What is the engine oil capacity for a drain and refill?,bm25,554,554;622;447;444;447,1,1,1,1,1.0
+corolla_01,corolla,What is the engine oil capacity for a drain and refill?,dense,554,554;447;447;446;554,1,1,1,1,1.0
+corolla_01,corolla,What is the engine oil capacity for a drain and refill?,hybrid,554,554;622;447;554;447,1,1,1,1,1.0
+corolla_02,corolla,What grade and viscosity of engine oil is recommended?,bm25,555,555;555;447;447;431,1,1,1,1,1.0
+corolla_02,corolla,What grade and viscosity of engine oil is recommended?,dense,555,555;555;447;554;554,1,1,1,1,1.0
+corolla_02,corolla,What grade and viscosity of engine oil is recommended?,hybrid,555,555;555;447;446;431,1,1,1,1,1.0
+corolla_03,corolla,What is the recommended cold tire inflation pressure for 195/65R15 tires?,bm25,560,560;510;464;566;466,1,1,1,1,1.0
+corolla_03,corolla,What is the recommended cold tire inflation pressure for 195/65R15 tires?,dense,560,464;466;566;572;560,5,0,0,1,0.2
+corolla_03,corolla,What is the recommended cold tire inflation pressure for 195/65R15 tires?,hybrid,560,464;560;466;566;572,2,0,1,1,0.5
+corolla_04,corolla,What kind of petrol does the engine need?,bm25,554;562,447;564;222;374;499,0,0,0,0,0.0
+corolla_04,corolla,What kind of petrol does the engine need?,dense,554;562,554;562;562;200;563,1,1,1,1,1.0
+corolla_04,corolla,What kind of petrol does the engine need?,hybrid,554;562,447;554;564;562;222,2,0,1,1,0.5
+corolla_05,corolla,The battery is flat and the car will not start. How do I connect the booster cables?,bm25,541;542,540;541;543;544;435,2,0,1,1,0.5
+corolla_05,corolla,The battery is flat and the car will not start. How do I connect the booster cables?,dense,541;542,541;540;452;542;542,1,1,1,1,1.0
+corolla_05,corolla,The battery is flat and the car will not start. How do I connect the booster cables?,hybrid,541;542,540;541;452;544;543,2,0,1,1,0.5
+corolla_06,corolla,What should I do if the vehicle overheats?,bm25,545;546;547,435;545;601;158;435,2,0,1,1,0.5
+corolla_06,corolla,What should I do if the vehicle overheats?,dense,545;546;547,83;545;545;547;571,2,0,1,1,0.5
+corolla_06,corolla,What should I do if the vehicle overheats?,hybrid,545;546;547,545;435;83;601;545,1,1,1,1,1.0
+corolla_07,corolla,I have a puncture. What should I do before jacking up the car?,bm25,522,435;522;435;214;248,2,0,1,1,0.5
+corolla_07,corolla,I have a puncture. What should I do before jacking up the car?,dense,522,524;524;442;522;607,4,0,0,1,0.25
+corolla_07,corolla,I have a puncture. What should I do before jacking up the car?,hybrid,522,522;435;524;524;435,1,1,1,1,1.0
+corolla_08,corolla,What should I check first if the malfunction indicator lamp comes on while driving?,bm25,507,435;507;435;564;75,2,0,1,1,0.5
+corolla_08,corolla,What should I check first if the malfunction indicator lamp comes on while driving?,dense,507,435;507;501;500;501,2,0,1,1,0.5
+corolla_08,corolla,What should I check first if the malfunction indicator lamp comes on while driving?,hybrid,507,435;507;501;501;75,2,0,1,1,0.5
+corolla_09,corolla,"What does the low engine oil pressure warning light indicate, and what should I do?",bm25,500;513,502;500;76;510;510,2,0,1,1,0.5
+corolla_09,corolla,"What does the low engine oil pressure warning light indicate, and what should I do?",dense,500;513,513;502;510;508;510,1,1,1,1,1.0
+corolla_09,corolla,"What does the low engine oil pressure warning light indicate, and what should I do?",hybrid,500;513,502;510;500;75;507,3,0,1,1,0.3333333333333333
+corolla_10,corolla,When does the maintenance required reminder light come on?,bm25,503;514,76;503;585;429;503,2,0,1,1,0.5
+corolla_10,corolla,When does the maintenance required reminder light come on?,dense,503;514,503;503;429;514;195,1,1,1,1,1.0
+corolla_10,corolla,When does the maintenance required reminder light come on?,hybrid,503;514,503;503;429;585;514,1,1,1,1,1.0
+corolla_11,corolla,"Where are the fuse boxes, and how do I remove a fuse?",bm25,474,476;476;474;475;248,3,0,1,1,0.3333333333333333
+corolla_11,corolla,"Where are the fuse boxes, and how do I remove a fuse?",dense,474,474;486;476;476;469,1,1,1,1,1.0
+corolla_11,corolla,"Where are the fuse boxes, and how do I remove a fuse?",hybrid,474,476;474;476;475;443,2,0,1,1,0.5
+corolla_12,corolla,How can I stop children from opening the back doors from the inside?,bm25,107,107;139;112;16;517,1,1,1,1,1.0
+corolla_12,corolla,How can I stop children from opening the back doors from the inside?,dense,107,111;107;54;122;603,2,0,1,1,0.5
+corolla_12,corolla,How can I stop children from opening the back doors from the inside?,hybrid,107,107;111;54;111;54,1,1,1,1,1.0

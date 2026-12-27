@@ -1,0 +1,15 @@
+# Secrets
+.env
+
+# Virtual environment and caches
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Built files (recreated by "python src/ingest.py")
+indexes/
+
+# Original 3D model downloads (about 135 MB). The app only needs the small
+# versions in static/models/, which tools/prepare_models.py makes from these.
+static/models/raw/

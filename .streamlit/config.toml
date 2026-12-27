@@ -1,0 +1,36 @@
+[server]
+address = "localhost"
+enableStaticServing = true
+
+[client]
+toolbarMode = "viewer"
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "dark"
+backgroundColor = "#0f1216"
+secondaryBackgroundColor = "#1a1f26"
+textColor = "#e8eaed"
+primaryColor = "#c9d1d9"
+borderColor = "#2e353f"
+headingFont = "Rajdhani"
+baseRadius = "0.6rem"
+paddingTop = "1.5rem"
+paddingBottom = "1rem"
+
+[[theme.fontFaces]]
+family = "Rajdhani"
+url = "app/static/fonts/Rajdhani-Medium.ttf"
+weight = 500
+
+[[theme.fontFaces]]
+family = "Rajdhani"
+url = "app/static/fonts/Rajdhani-SemiBold.ttf"
+weight = 600
+
+[[theme.fontFaces]]
+family = "Rajdhani"
+url = "app/static/fonts/Rajdhani-Bold.ttf"
+weight = 700
